@@ -1,0 +1,12 @@
+ستور	معنی فارسی
+color	رنگ متن
+background	پس‌زمینه
+background-color	رنگ پس‌زمینه
+background-image	تصویر پس‌زمینه
+background-size	اندازه تصویر پس‌زمینه
+background-position	موقعیت تصویر پس‌زمینه
+background-repeat	تکرار تصویر پس‌زمینه
+background-attachment	ثابت یا متحرک بودن پس‌زمینه
+opacity	میزان شفافیت
+linear-gradient	گرادیانت خطی
+radial-gradient	گرادیانت شعاعی
