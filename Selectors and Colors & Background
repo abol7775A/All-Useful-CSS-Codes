@@ -1,0 +1,28 @@
+دستور	معنی فارسی
+color	رنگ متن
+background	پس‌زمینه
+background-color	رنگ پس‌زمینه
+background-image	تصویر پس‌زمینه
+background-size	اندازه تصویر پس‌زمینه
+background-position	موقعیت تصویر پس‌زمینه
+background-repeat	تکرار تصویر پس‌زمینه
+background-attachment	ثابت یا متحرک بودن پس‌زمینه
+opacity	میزان شفافیت
+linear-gradient	گرادیانت خطی
+radial-gradient	گرادیانت شعاعی
+دستور	معنی فارسی
+font-size	اندازه فونت
+font-family	نوع فونت
+font-weight	ضخامت فونت
+font-style	سبک فونت
+text-align	تراز متن
+text-decoration	تزئین متن
+text-transform	تغییر حروف
+text-shadow	سایه متن
+line-height	فاصله بین خطوط
+letter-spacing	فاصله بین حروف
+word-spacing	فاصله بین کلمات
+white-space	نحوه نمایش فاصله‌ها و خطوط
+text-indent	تورفتگی خط اول
+direction	جهت نوشتار
+vertical-align	تراز عمودی
